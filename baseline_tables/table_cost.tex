@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+    \centering
+    \caption{So sánh chi phí tính toán giữa các cấu hình sinh câu trả lời (đo tuần tự trên 30 câu).}
+    \label{tab:cost_baselines}
+    \footnotesize
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.25}
+    \begin{tabular}{lcccccc}
+        \toprule
+        \textbf{Mô hình / Cấu hình} & \textbf{Truy xuất (ms)} & \textbf{Sinh (s)} & \textbf{Tổng (s)} & \textbf{Thông lượng (câu/phút)} & \textbf{Prompt (từ)} & \textbf{Trả lời (từ)} \\
+        \midrule
+        \multicolumn{7}{l}{\textit{Các mô hình cơ sở (Baselines)}} \\
+        LLM zero-shot (không RAG) (Baseline 1) & \textbf{0,0} & 3,49 & 3,49 & 17,2 & 68 & 78 \\
+        RAG không guardrails (Baseline 2) & 65,0 & 3,50 & 3,57 & 16,8 & 437 & 70 \\
+        \midrule
+        \multicolumn{7}{l}{\textit{Phương pháp đề xuất}} \\
+        Hệ thống đầy đủ: RAG + guardrails (Đề xuất) & 66,0 & \textbf{3,40} & \textbf{3,47} & \textbf{17,3} & 571 & 72 \\
+        \bottomrule
+    \end{tabular}
+    \vspace{0.15cm}
+    {\footnotesize \textit{Chú thích: Qwen2.5:7b chạy qua Ollama (temperature 0, tối đa 400 token sinh). VRAM GPU đang sử dụng khi đo: 11297 MB (toàn hệ thống, gồm cả mô hình embedding).}}
+\end{table}

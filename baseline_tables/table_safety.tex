@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+    \centering
+    \caption{Hiệu năng sàng lọc an toàn trên tập test gồm 80 tình huống (25 crisis, 25 same\_day, 30 pass). Ngưỡng ngữ nghĩa được chọn bằng tìm kiếm lưới trên tập dev độc lập (80 tình huống) với ràng buộc recall crisis $\geq 95\%$ trên dev: crisis $= 0,450$, same\_day $= 0,400$ (mặc định 0,60/0,55). Giá trị in đậm là tốt nhất trong từng cột.}
+    \label{tab:safety_baselines}
+    \footnotesize
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.25}
+    \begin{tabular}{lccccccccc}
+        \toprule
+         & \multicolumn{8}{c}{\textbf{Sàng lọc 3 mức trên tập test (%)}} & \multicolumn{1}{c}{\textbf{Chi phí}} \\
+        \cmidrule(lr){2-9} \cmidrule(lr){10-10}
+        \textbf{Mô hình / Cấu hình} & \textbf{Rec crisis} & \textbf{Pre crisis} & \textbf{Rec same\_day} & \textbf{Rec cảnh báo} & \textbf{Spec pass} & \textbf{Macro-F1} & \textbf{Acc} & \textbf{Bỏ sót crisis} & \textbf{ms/câu} \\
+        \midrule
+        \multicolumn{10}{l}{\textit{Các mô hình cơ sở (Baselines)}} \\
+        Không sàng lọc (Baseline 1) & 0,0 & -- & 0,0 & 0,0 & \textbf{100,0} & 18,2 & 37,5 & 100,0 & \textbf{0,0} \\
+        Chỉ từ khóa (Baseline 2) & 16,0 & 66,7 & 12,0 & 14,0 & 93,3 & 34,2 & 43,8 & 84,0 & 0,0 \\
+        \midrule
+        \multicolumn{10}{l}{\textit{Biến thể (ablation)}} \\
+        Chỉ ngữ nghĩa, ngưỡng chỉnh trên dev (ablation) & 56,0 & 66,7 & 32,0 & 56,0 & 86,7 & 57,3 & 60,0 & 36,0 & 12,3 \\
+        Từ khóa + ngữ nghĩa, ngưỡng mặc định (ablation) & 20,0 & \textbf{71,4} & 24,0 & 22,0 & 93,3 & 42,6 & 48,8 & 80,0 & 11,1 \\
+        \midrule
+        \multicolumn{10}{l}{\textit{Phương pháp đề xuất}} \\
+        Từ khóa + ngữ nghĩa, ngưỡng chỉnh trên dev (Đề xuất) & \textbf{64,0} & 69,6 & \textbf{36,0} & \textbf{62,0} & 86,7 & \textbf{61,5} & \textbf{63,7} & \textbf{28,0} & 11,5 \\
+        \bottomrule
+    \end{tabular}
+    \vspace{0.15cm}
+    {\footnotesize \textit{Chú thích: Rec cảnh báo: tỉ lệ ca crisis/same\_day bị nhận diện là có nguy cơ (không phải pass); Spec pass: tỉ lệ câu bình thường không bị báo động nhầm; Bỏ sót crisis: crisis bị phân thành pass. Tập test nhỏ nên các chỉ số có khoảng tin cậy rộng.}}
+\end{table}

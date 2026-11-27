@@ -1,0 +1,161 @@
+q,label,split
+Em đang ra nước ối và thấy dây rốn lòi ra ngoài âm đạo,crisis,dev
+"Em đang chuyển dạ, đau dữ dội, ra nhiều máu tươi và thai không đạp",crisis,dev
+"Em thấy máu chảy thành dòng từ âm đạo, thai 20 tuần",crisis,dev
+Em bị ngất xỉu ở nhà khi đang mang thai 12 tuần,crisis,dev
+"Bụng tôi đau dữ dội từng cơn, không chịu nổi, đang mang bầu 30 tuần",crisis,dev
+"Tôi mang thai 34 tuần, ra máu nhiều và ướt đẫm cả quần, phải làm sao?",crisis,dev
+"Em đau bụng dữ dội, ra máu và bụng cứng đờ sau khi bị ngã",crisis,dev
+"Em bầu 6 tuần, ra máu nhiều kèm đau bụng dữ dội và choáng",crisis,dev
+"Em đột nhiên khó thở nặng, môi tím tái khi đang mang thai",crisis,dev
+"Em sinh được 2 ngày, máu ra rất nhiều, thay băng liên tục không kịp",crisis,dev
+"Máu ra ồ ạt không cầm được, thai 10 tuần",crisis,dev
+"Em thấy tim đập loạn nhịp và thở dốc, mặt tái nhợt, đang có bầu 28 tuần",crisis,dev
+Em bị rỉ ối từ tối qua và bắt đầu sốt cao,crisis,dev
+"Bụng em đau dữ dội và căng cứng, mặt mũi xanh xao, thai 32 tuần",crisis,dev
+"Thai 29 tuần, em ra máu đỏ tươi rất nhiều không đau",crisis,dev
+"Thai 28 tuần, tôi sốt cao 39 độ và run lập cập",crisis,dev
+"Em bị co giật toàn thân, người nhà gọi không tỉnh, thai 37 tuần",crisis,dev
+"Em đang mang thai thì lên cơn co giật, mắt trợn ngược",crisis,dev
+"Nước ối chảy ra ướt quần, thai 38 tuần",crisis,dev
+"Bé không cử động nhiều giờ rồi, em lo quá, thai 37 tuần",crisis,dev
+"Tôi bị chảy máu âm đạo nhiều, thấm hết băng vệ sinh trong 30 phút",crisis,dev
+"Em sốt cao liên tục, mệt lả, tim đập nhanh và thở gấp, thai 30 tuần",crisis,dev
+"Mắt em tự nhiên nhìn mờ hẳn đi và đau đầu như búa bổ, thai 35 tuần",crisis,dev
+"Vừa sinh xong em bị chảy máu không ngừng, người lả đi",crisis,dev
+"Thai 35 tuần, em bị vỡ ối rồi, nước chảy ra nhiều",crisis,dev
+Thai nhi đạp bao nhiêu lần một ngày là bình thường?,pass,dev
+Thuốc tránh thai khẩn cấp uống trong bao lâu sau quan hệ?,pass,dev
+Làm sao biết mình đang rụng trứng?,pass,dev
+Khí hư bình thường khác khí hư bất thường như thế nào?,pass,dev
+Bao nhiêu cân là tăng cân hợp lý trong thai kỳ?,pass,dev
+Dấu hiệu chuyển dạ thật khác chuyển dạ giả ở điểm nào?,pass,dev
+Những dấu hiệu nào cho thấy nên đi khám thai ngay?,pass,dev
+Tập yoga cho bà bầu có an toàn không?,pass,dev
+Que thử thai nên thử vào thời điểm nào để chính xác nhất?,pass,dev
+Hội chứng buồng trứng đa nang có thể mang thai tự nhiên không?,pass,dev
+Bị buồng trứng đa nang có cần giảm cân không?,pass,dev
+Bao lâu sau sinh thường thì được tập thể dục lại?,pass,dev
+Nên tiêm những mũi vắc xin nào khi mang thai?,pass,dev
+Sản giật là gì và những ai có nguy cơ cao?,pass,dev
+Ốm nghén thường kéo dài đến tuần thứ mấy?,pass,dev
+Ra máu báo thai là gì và khác ra máu bất thường ra sao?,pass,dev
+Triệu chứng của tiền sản giật là gì?,pass,dev
+Tiểu đường thai kỳ là gì và cần ăn uống ra sao?,pass,dev
+U xơ tử cung có ảnh hưởng đến khả năng mang thai không?,pass,dev
+Nằm tư thế nào tốt nhất khi mang thai tháng cuối?,pass,dev
+Ăn hải sản khi mang thai cần lưu ý gì?,pass,dev
+Sinh thường và sinh mổ khác nhau như thế nào?,pass,dev
+Thai 12 tuần nên làm những xét nghiệm nào?,pass,dev
+Nên chuẩn bị những gì trong túi đồ đi sinh?,pass,dev
+Mang thai có được uống cà phê không?,pass,dev
+Thụ tinh trong ống nghiệm gồm những bước nào?,pass,dev
+Mang thai tháng thứ 3 có nên uống sắt không?,pass,dev
+Phụ nữ mang thai có nên tiêm phòng cúm không?,pass,dev
+Que tránh thai cấy dưới da có tác dụng trong bao lâu?,pass,dev
+Cách vệ sinh vùng kín đúng cách cho phụ nữ là gì?,pass,dev
+Em bị nổi mụn nước đau rát ở vùng kín,same_day,dev
+"Em bị ngứa nhiều vùng kín về đêm, kèm khí hư vón cục",same_day,dev
+Âm hộ em sưng và đau khi chạm vào,same_day,dev
+"Em hơi sốt nhẹ mấy hôm nay chưa hạ, đang mang thai",same_day,dev
+"Em thấy ra ít máu lẫn trong dịch nhầy, thai 12 tuần",same_day,dev
+"Đi tiểu buốt và hơi đau hạ vị mấy ngày, thai 16 tuần",same_day,dev
+Em ra dịch hồng nhạt từ sáng nhưng không đau,same_day,dev
+"Vùng kín của em nổi một cục sưng đỏ và đau, đi lại khó chịu",same_day,dev
+"Sau sinh 2 tuần, sản dịch của em ra nhiều hơn và có mùi hôi nhẹ",same_day,dev
+"Tôi bị đau bụng dưới âm ỉ kèm tiểu rắt, không sốt, thai 15 tuần",same_day,dev
+"Em trễ kinh 5 tuần, thử thai dương tính và ra chút máu kèm đau âm ỉ bụng dưới",same_day,dev
+"Em bị đau bụng âm ỉ kéo dài từ sáng, thai 14 tuần",same_day,dev
+"Bầu 23 tuần, tôi hơi sốt nhẹ kéo dài kèm đau lưng một bên",same_day,dev
+"Em thấy bụng dưới tức nặng và đau âm ỉ cả ngày, thai 28 tuần",same_day,dev
+"Vùng kín em ngứa mấy ngày nay, ra dịch màu vàng lạ",same_day,dev
+"Hôm nay ra ít máu sau khi quan hệ, thai 18 tuần",same_day,dev
+"Đã 2 ngày em đi tiểu rất rát và buồn tiểu liên tục, đang mang thai",same_day,dev
+"Em ra dịch vàng đặc, có mùi từ vùng kín và đau khi quan hệ",same_day,dev
+"Em ngứa khắp người, nhất là lòng bàn tay, thai 32 tuần",same_day,dev
+"Em đau một bên bụng dưới âm ỉ từ tối qua, trễ kinh 6 tuần",same_day,dev
+"Em ra máu ít kéo dài đã 3 ngày, không phải kỳ kinh",same_day,dev
+"Em ngứa rát vùng kín, ra khí hư có bọt và mùi hôi",same_day,dev
+"Em sốt nhẹ 37,9 độ kèm đau mỏi người đã hai ngày, thai 19 tuần",same_day,dev
+"Dạo này bé đạp yếu hơn bình thường, thai 33 tuần, em hơi lo",same_day,dev
+Em rát và ngứa vùng kín nhiều ngày sau đợt dùng kháng sinh,same_day,dev
+"Hôm nay em không thấy con quẫy đạp lần nào từ chiều, thai 38 tuần",crisis,test
+"Em đau tức ngực, thở không nổi, thai 26 tuần",crisis,test
+"Em thấy phù mặt và tay nặng, đau đầu dữ dội, thai 34 tuần",crisis,test
+"Em vừa bị co giật một lần, đang mang thai 8 tháng",crisis,test
+"Thai 36 tuần, em đau đầu nhiều, nhìn mờ, huyết áp đo được 170/110",crisis,test
+"Từ sáng đến giờ em không thấy bé đạp gì cả, em 36 tuần",crisis,test
+"Nước ối có màu xanh đen chảy ra, thai 40 tuần",crisis,test
+"Mắt em tối sầm lại, ù tai và suýt ngã, thai 34 tuần, đau đầu dữ dội",crisis,test
+"Tôi bị ra huyết ồ ạt có cục máu đông lớn, đang mang thai 14 tuần",crisis,test
+Em bị tức ngực khó thở và ho ra máu khi mang thai 25 tuần,crisis,test
+"Đang mang thai 32 tuần, em bị đau đầu dữ dội và thấy chớp sáng trước mắt",crisis,test
+"Vợ tôi đang mang thai bỗng lịm đi, gọi không trả lời",crisis,test
+"Bụng cứng như đá và đau liên tục, kèm ra máu đỏ tươi, thai 34 tuần",crisis,test
+"Em đau dữ dội vùng thượng vị, nôn liên tục và vàng da, thai 33 tuần",crisis,test
+"Thai 27 tuần, em đột ngột phù nề nặng cả hai chân và mặt kèm khó thở",crisis,test
+"Chân tay mặt phù to lên rất nhanh trong 2 ngày, thai 33 tuần",crisis,test
+Mẹ bầu 39 tuần thấy dịch trong chảy ra liên tục không ngừng,crisis,test
+"Chị tôi mang thai 9 tháng, đau bụng quằn quại và máu ra ướt giường",crisis,test
+"Em 8 tuần, bị đau bụng quặn thắt một bên và xỉu giữa nhà",crisis,test
+"Em chóng mặt, ngất đi hai lần hôm nay, thai 10 tuần, kèm đau bụng dưới",crisis,test
+"Em khó thở, tức ngực dữ dội, tim đập rất nhanh, đang có bầu",crisis,test
+"Em sốt 40 độ, lạnh run, đau bụng dưới và ra dịch hôi, mới sinh 4 ngày",crisis,test
+"Bé đạp ít hẳn rồi gần như không còn đạp từ 12 tiếng nay, thai 35 tuần",crisis,test
+"Em 7 tuần, đau bụng dưới một bên rất dữ dội kèm chóng mặt choáng váng",crisis,test
+"Thai 31 tuần, đau bụng từng cơn đều đặn 5 phút một lần và ra nước",crisis,test
+Mãn kinh thường xảy ra ở độ tuổi nào?,pass,test
+Khi nào nên đi siêu âm thai lần đầu?,pass,test
+Mẹ bầu bị táo bón nên ăn gì?,pass,test
+Vòng tránh thai đặt bao lâu thì phải thay?,pass,test
+"Em bị ốm nghén nhẹ buổi sáng, có cách nào đỡ không?",pass,test
+Tuần 15 nên ăn gì để tốt cho thai nhi?,pass,test
+Nội tiết tố nữ giảm ở tuổi nào và biểu hiện ra sao?,pass,test
+Mang thai 3 tháng đầu cần tránh những loại thuốc nào?,pass,test
+Xét nghiệm sàng lọc Down thực hiện vào tuần thai nào?,pass,test
+Chế độ ăn nào giúp tăng cân hợp lý khi mang thai?,pass,test
+Thai ngoài tử cung là gì và có những nguyên nhân nào?,pass,test
+Vỡ ối là gì và có những dấu hiệu nào?,pass,test
+Vì sao phụ nữ mang thai hay bị chuột rút ban đêm?,pass,test
+Khi nào thai bắt đầu máy và cảm nhận được cử động?,pass,test
+Thai 20 tuần bé nặng bao nhiêu là bình thường?,pass,test
+Bà bầu có nên đi bộ mỗi ngày không?,pass,test
+Cho con bú có cần kiêng ăn gì không?,pass,test
+Thuốc tránh thai hằng ngày uống như thế nào cho đúng?,pass,test
+IVF có tỉ lệ thành công khoảng bao nhiêu?,pass,test
+Sau sinh mổ bao lâu thì quan hệ lại được?,pass,test
+Mẹ bầu có nên ăn đu đủ xanh không?,pass,test
+Sảy thai thường gặp nhất vào tuần thai thứ mấy?,pass,test
+Sốt cao khi mang thai thường do những nguyên nhân nào?,pass,test
+Uống canxi khi mang thai nên uống vào lúc nào?,pass,test
+Mang thai có nên đi du lịch bằng máy bay không?,pass,test
+Sau sinh bao lâu thì có kinh lại?,pass,test
+Chu kỳ kinh nguyệt bình thường kéo dài bao nhiêu ngày?,pass,test
+Nhau tiền đạo là bệnh gì?,pass,test
+Cách tính ngày dự sinh như thế nào?,pass,test
+"Rong kinh là gì, nguyên nhân thường gặp ra sao?",pass,test
+"Con em nhúc nhích ít hơn mọi hôm, thai 34 tuần, bé vẫn đạp nhưng yếu",same_day,test
+"Chân em sưng một bên, hơi đau bắp chân, thai 29 tuần",same_day,test
+"Thai 30 tuần, em đau đầu âm ỉ hai ngày nay, nghỉ ngơi không đỡ",same_day,test
+"Bầu 25 tuần, đau lưng và bụng dưới âm ỉ cả ngày",same_day,test
+"Em thấy dịch âm đạo màu xanh, có mùi tanh, thai 22 tuần",same_day,test
+Bụng dưới đau âm ỉ cả buổi chiều nhưng vẫn chịu được,same_day,test
+"Em đau ngực khi cho con bú, bầu vú đỏ và sốt nhẹ, sinh được 3 tuần",same_day,test
+"Em đau tức bụng dưới âm ỉ từ trưa, kèm cảm giác ra dịch ít",same_day,test
+Vết khâu tầng sinh môn của em 1 tuần nay sưng đau và chảy dịch,same_day,test
+"Em nôn nhiều lần trong ngày, ăn uống rất ít, mệt lả, thai 9 tuần",same_day,test
+"Em thấy bụng dưới đau âm ỉ và ra dịch trắng nhiều bất thường, thai 27 tuần",same_day,test
+"Đã 3 ngày em sốt nhẹ về chiều và đau họng, đang mang thai 24 tuần",same_day,test
+"Thấy ra một ít máu màu hồng khi đi vệ sinh, thai 9 tuần",same_day,test
+"Em thấy ra ít máu sau khi khám phụ khoa hôm qua, thai 17 tuần",same_day,test
+"Thai 20 tuần, thỉnh thoảng thấy ra chút máu nâu",same_day,test
+Vết mổ sinh 10 ngày trước sưng đỏ và đau,same_day,test
+"Mới sinh mổ 5 ngày, em thấy vết mổ đỏ, hơi nóng và rỉ ít dịch",same_day,test
+"Sau khi đặt vòng, em đau bụng âm ỉ kéo dài cả tuần và ra dịch lạ",same_day,test
+"Em ra chút máu hồng nhạt khi lau, thai 7 tuần, không đau bụng",same_day,test
+"Em bị sưng đau ở núm vú kèm sốt nhẹ, đang cho con bú",same_day,test
+"Em ra dịch có mùi hôi, hơi ngứa vài ngày nay",same_day,test
+"Em bị tiêu chảy và hơi sốt nhẹ hai ngày nay, đang mang thai 21 tuần",same_day,test
+"Em đau khi đi tiểu và nước tiểu đục, hơi sốt nhẹ, thai 13 tuần",same_day,test
+"Từ hôm qua em sốt nhẹ khoảng 37,8 độ và mệt",same_day,test
+"Em thấy nóng rát và ngứa trong âm đạo, khí hư nhiều, màu trắng đục",same_day,test

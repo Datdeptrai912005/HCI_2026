@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+    \centering
+    \caption{Hiệu năng truy xuất (\%) của các cấu hình truy xuất. Giao thức A: 4754 câu hỏi, chỉ mục chứa cả câu hỏi gốc; giao thức B: 4708 câu hỏi, chỉ mục chỉ chứa phần trả lời. Giá trị in đậm là tốt nhất trong từng cột.}
+    \label{tab:retrieval_baselines}
+    \footnotesize
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.25}
+    \begin{tabular}{lccccccccc}
+        \toprule
+         & \multicolumn{4}{c}{\textbf{Giao thức A (chunk gốc)}} & \multicolumn{4}{c}{\textbf{Giao thức B (bỏ câu hỏi)}} & \multicolumn{1}{c}{\textbf{Chi phí}} \\
+        \cmidrule(lr){2-5} \cmidrule(lr){6-9} \cmidrule(lr){10-10}
+        \textbf{Mô hình / Cấu hình} & \textbf{Hit@1} & \textbf{Hit@3} & \textbf{Hit@5} & \textbf{MRR@5} & \textbf{Hit@1} & \textbf{Hit@3} & \textbf{Hit@5} & \textbf{MRR@5} & \textbf{ms/truy vấn} \\
+        \midrule
+        \multicolumn{10}{l}{\textit{Các mô hình cơ sở (Baselines)}} \\
+        BM25 thuần (Baseline 1) & \textbf{98,30} & \textbf{99,79} & \textbf{99,89} & \textbf{99,04} & 49,72 & 61,15 & 65,08 & 55,79 & 29,0 \\
+        Dense thuần (Baseline 2) & 95,54 & 97,94 & 98,51 & 96,81 & 55,33 & 65,97 & 69,44 & 60,86 & \textbf{15,5} \\
+        \midrule
+        \multicolumn{10}{l}{\textit{Biến thể (ablation)}} \\
+        Hybrid RRF, không trọng số nguồn & 97,06 & 99,45 & 99,83 & 98,30 & 56,10 & 67,16 & 71,30 & 62,02 & 44,5 \\
+        \midrule
+        \multicolumn{10}{l}{\textit{Phương pháp đề xuất}} \\
+        Hybrid RRF + trọng số nguồn (Đề xuất) & 96,99 & 99,43 & 99,83 & 98,26 & \textbf{56,14} & \textbf{67,23} & \textbf{71,37} & \textbf{62,06} & 44,5 \\
+        \bottomrule
+    \end{tabular}
+    \vspace{0.15cm}
+    {\footnotesize \textit{Chú thích: Hit@k: tỉ lệ câu hỏi có chunk đúng trong top-k; MRR@k: nghịch đảo thứ hạng trung bình; độ trễ đo ở giao thức A (một luồng, gồm mã hóa truy vấn).}}
+\end{table}
